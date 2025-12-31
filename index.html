@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year 💕</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  box-sizing:border-box;
+}
+body{
+  margin:0;
+  font-family:'Segoe UI', cursive;
+  background:linear-gradient(120deg,#ffd6e8,#fff0f5);
+  overflow-x:hidden;
+  color:#333;
+}
+
+/* floating hearts */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  font-size:20px;
+  animation:floatUp 10s linear infinite;
+  opacity:0.6;
+}
+@keyframes floatUp{
+  0%{transform:translateY(0);opacity:0}
+  10%{opacity:0.6}
+  100%{transform:translateY(-110vh);opacity:0}
+}
+
+section{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+  text-align:center;
+}
+
+h1{
+  color:#ff4d88;
+  font-size:34px;
+}
+h2{
+  color:#ff6699;
+}
+p{
+  font-size:18px;
+  max-width:520px;
+  line-height:1.7;
+}
+
+button{
+  margin-top:25px;
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(45deg,#ff4d88,#ff85a2);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  box-shadow:0 10px 20px rgba(255,77,136,0.3);
+}
+button:hover{
+  transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- hearts -->
+<script>
+for(let i=0;i<20;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="💖";
+  h.style.left=Math.random()*100+"%";
+  h.style.animationDuration=(6+Math.random()*6)+"s";
+  document.body.appendChild(h);
+}
+</script>
+
+<!-- SCREEN 1 -->
+<section>
+  <h1>Happy New Year, mera pyaara babu 💕</h1>
+  <p>
+    Tum ho toh har din thoda zyada special lagta hai 🥰  
+    aur har saal bas tumhara ho jaata hai 💫
+  </p>
+  <button onclick="next()">LET’S GO 💖</button>
+</section>
+
+<!-- SCREEN 2 -->
+<section>
+  <h2>Our Little 2026 💞</h2>
+  <p>
+    ☑ Saath hasna  
+    <br>☑ Thoda sa ladna  
+    <br>☑ Phir aur zyada pyaar karna  
+    <br>☑ Aur zindagi bhar ka saath 🫶
+  </p>
+  <button onclick="next()">CONTINUE →</button>
+</section>
+
+<!-- SCREEN 3 -->
+<section>
+  <h2>Just Saying 🥺</h2>
+  <p>
+    Tum meri zindagi ka woh hissa ho  
+    jisko main har dua mein bina bole maang leta hoon ❤️
+  </p>
+  <button onclick="next()">NEXT 💌</button>
+</section>
+
+<!-- SCREEN 4 -->
+<section>
+  <h2>Sealed With Love 💖</h2>
+  <p>
+    Happy New Year, my heart 💕  
+    Dua hai ki 2026  
+    hum dono ke liye  
+    aur bhi pyaara ho 🌸
+  </p>
+  <button onclick="next()">ONE LAST NOTE ✨</button>
+</section>
+
+<!-- SCREEN 5 -->
+<section>
+  <h2>Hey You 🫶</h2>
+  <p>
+    Agar kabhi duniya thodi si heavy lagne lage na,  
+    toh bas yaad rakhna  
+    koi hai jo tumse  
+    bina reason bohot pyaar karta hai 🥹❤️
+  </p>
+  <button onclick="next()">FINAL 💕</button>
+</section>
+
+<!-- SCREEN 6 -->
+<section>
+  <h1>Always Yours 💞</h1>
+  <p>— Akshat 💌</p>
+</section>
+
+<script>
+function next(){
+  window.scrollBy({
+    top: window.innerHeight,
+    behavior:"smooth"
+  });
+}
+</script>
+
+</body>
+</html>
